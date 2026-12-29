@@ -79,3 +79,7 @@ erDiagram
 3. [School facilities](https://www.sskapurthala.com/facilities.php) describes the residential house system.
 
 These historical results are a partial archive. All cadet names, numbers, duties, attendance and rotation rules are fictional. This independent single-user teaching demo has no login or multi-user controls. Keep real student records out of it.
+
+## Community
+
+[Join the Discord](https://discord.gg/yzRuSd8bgT) for setup help, troubleshooting and ideas. Mention **KapSync** in **#app-support**. Use GitHub Issues for reproducible bugs and report security concerns privately.
