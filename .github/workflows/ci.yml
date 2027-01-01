@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install lint tools
+        run: python -m pip install ruff
+      - name: Lint Python
+        run: ruff check app.py test_http.py check_html.py
+      - name: Run HTTP tests
+        run: python test_http.py
+      - name: Check HTML
+        run: python check_html.py
