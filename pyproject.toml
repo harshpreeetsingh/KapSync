@@ -1,0 +1,3 @@
+[tool.ruff.lint]
+# Validation helpers raise ValueError so the API can return one 409 path.
+ignore = ["TRY004"]
